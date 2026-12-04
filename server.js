@@ -1,8 +1,4 @@
 const path = require('path');
-
-require('dotenv').config({
-    path: path.resolve(__dirname, '../ai-stock-predictor/.env')
-});
 require('dotenv').config({
     path: path.resolve(__dirname, '.env')
 });
